@@ -1,5 +1,5 @@
 .girl {
-  animation: girl 2.7s infinite steps(1);
+  animation: girl 3s infinite steps(1);
 }
 @keyframes girl {
   0% {
