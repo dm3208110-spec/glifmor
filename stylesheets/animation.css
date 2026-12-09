@@ -1,0 +1,23 @@
+.girl {
+  animation: girl 2.7s infinite steps(1);
+}
+@keyframes girl {
+  0% {
+    background-position-x: 0;
+  }
+  20% {
+    background-position-x: -242px;
+  }
+  40% {
+    background-position-x: -484px;
+  }
+  60% {
+    background-position-x: -726px;
+  }
+  80% {
+    background-position-x: -968px;
+  }
+  100% {
+    background-position-x: -1210px;
+  }
+}
