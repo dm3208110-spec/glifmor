@@ -1,23 +1,124 @@
-.girl {
-  animation: girl 3s infinite steps(1);
+.fone-before {
+  animation: fone-before 3s infinite alternate;
 }
-@keyframes girl {
+
+.fone-center {
+  animation: fone-center 2s infinite alternate;
+}
+
+.fone-after {
+  animation: fone-after 3s infinite alternate;
+}
+
+@keyframes fone-before {
+  0% {
+    opacity: 1;
+  }
+  25% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes fone-center {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes fone-after {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.game-name {
+  animation: game-name 7s linear infinite;
+}
+
+@keyframes game-name {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes game-name-reverse {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.gogirl {
+  animation: gogirl 1s infinite steps(1);
+}
+
+@keyframes gogirl {
   0% {
     background-position-x: 0;
   }
-  20% {
-    background-position-x: -242px;
+  25% {
+    background-position-x: -332px;
   }
-  40% {
-    background-position-x: -484px;
+  50% {
+    background-position-x: -664px;
   }
-  60% {
-    background-position-x: -726px;
-  }
-  80% {
-    background-position-x: -968px;
+  75% {
+    background-position-x: -996px;
   }
   100% {
-    background-position-x: -1210px;
+    background-position-x: -1328px;
   }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.marquee_row {
+  animation: marquee 10s linear infinite;
+}
+
+.marquee_row_two {
+  animation: marquee 10s linear infinite;
 }
