@@ -1,13 +1,13 @@
 .fone-before {
-  animation: fone-before 3s infinite alternate;
+  animation: fone-before 3s infinite linear alternate;
 }
 
 .fone-center {
-  animation: fone-center 2s infinite alternate;
+  animation: fone-center 2s infinite linear alternate;
 }
 
 .fone-after {
-  animation: fone-after 3s infinite alternate;
+  animation: fone-after 3s infinite linear alternate;
 }
 
 @keyframes fone-before {
@@ -54,7 +54,7 @@
     opacity: 0;
   }
   50% {
-    opacity: 1;
+    opacity: 0;
   }
   75% {
     opacity: 1;
@@ -65,7 +65,7 @@
 }
 
 .game-name {
-  animation: game-name 7s linear infinite;
+  animation: game-name-reverse 7s linear infinite;
 }
 
 @keyframes game-name {
@@ -85,28 +85,6 @@
   }
 }
 
-.gogirl {
-  animation: gogirl 1s infinite steps(1);
-}
-
-@keyframes gogirl {
-  0% {
-    background-position-x: 0;
-  }
-  25% {
-    background-position-x: -332px;
-  }
-  50% {
-    background-position-x: -664px;
-  }
-  75% {
-    background-position-x: -996px;
-  }
-  100% {
-    background-position-x: -1328px;
-  }
-}
-
 @keyframes marquee {
   0% {
     transform: translateX(-50%);
@@ -121,4 +99,113 @@
 
 .marquee_row_two {
   animation: marquee 10s linear infinite;
+}
+
+.girl {
+  animation:
+    walk-cycle 1s step-end infinite,
+    walk-path 4s linear infinite;
+}
+
+@keyframes walk-cycle {
+  0% {
+    background-position: 0 0;
+  }
+  20% {
+    background-position: 25% 0;
+  }
+  40% {
+    background-position: 50% 0;
+  }
+  60% {
+    background-position: 75% 0;
+  }
+  80%,
+  100% {
+    background-position: 100% 0;
+  }
+}
+
+@keyframes walk-path {
+  0% {
+    left: -15.62%;
+  }
+  90%,
+  100% {
+    left: 100%;
+  }
+}
+
+.clock-off {
+  animation: swap-off 3s step-end infinite;
+}
+
+.clock-on {
+  animation: swap-on 3s step-end infinite;
+}
+
+.mirror-off {
+  animation: swap-off 3s step-end infinite;
+}
+
+.mirror-on {
+  animation: swap-on 3s step-end infinite;
+}
+
+.sign-off {
+  animation: swap-off 3.5s step-endn infinite;
+}
+
+.sign-on {
+  animation: swap-on 3.5s step-end infinite;
+}
+
+.sign-date {
+  animation: sign-date-angle 3.5s step-end infinite;
+}
+
+@keyframes sign-date-angle {
+  0% {
+    top: 69%;
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  50%,
+  100% {
+    top: 69%;
+    transform: translate(-50%, -50%) rotate(-7deg);
+  }
+}
+
+@keyframes swap-off {
+  0% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes swap-on {
+  0% {
+    opacity: 0;
+  }
+  50%,
+  100% {
+    opacity: 1;
+  }
+}
+
+.candle:hover .candle-off {
+  opacity: 0;
+}
+.candle:hover .candle-on {
+  opacity: 1;
+}
+
+.grave:hover .grave-cross {
+  opacity: 0;
+}
+.grave:hover .grave-name {
+  opacity: 1;
 }

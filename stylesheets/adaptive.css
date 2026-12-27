@@ -1,0 +1,36 @@
+@media (max-width: 874px) {
+  .world {
+    grid-template-columns: 1fr;
+  }
+  .left-column,
+  .right-column {
+    display: contents;
+  }
+
+  .candels {
+    order: 1;
+  }
+
+  .storm {
+    order: 2;
+  }
+
+  .cemetery {
+    order: 3;
+  }
+
+  .mirror-wall {
+    order: 4;
+  }
+
+  .hallway {
+    order: 5;
+  }
+
+  .sign-wall {
+    order: 6;
+  }
+  .final {
+    order: 7;
+  }
+}
