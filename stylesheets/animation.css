@@ -1,66 +1,42 @@
 .fone-before {
-  animation: fone-before 3s infinite linear alternate;
+  opacity: 1;
+  animation: none;
 }
 
 .fone-center {
-  animation: fone-center 2s infinite linear alternate;
+  animation: fone-center 6s linear infinite;
 }
 
 .fone-after {
-  animation: fone-after 3s infinite linear alternate;
-}
-
-@keyframes fone-before {
-  0% {
-    opacity: 1;
-  }
-  25% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0;
-  }
-  75% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
+  animation: fone-after 6s linear infinite;
 }
 
 @keyframes fone-center {
-  0% {
+  0%,
+  20% {
     opacity: 0;
   }
-  25% {
-    opacity: 0;
-  }
-  50% {
+  30%,
+  60% {
     opacity: 1;
   }
-  75% {
-    opacity: 0;
-  }
+  70%,
   100% {
     opacity: 0;
   }
 }
 
 @keyframes fone-after {
-  0% {
-    opacity: 0;
-  }
-  25% {
-    opacity: 0;
-  }
+  0%,
   50% {
     opacity: 0;
   }
-  75% {
+  60%,
+  85% {
     opacity: 1;
   }
   100% {
-    opacity: 1;
+    opacity: 0;
   }
 }
 
@@ -70,18 +46,18 @@
 
 @keyframes game-name {
   0% {
-    transform: translateX(-100%);
+    transform: translateX(0);
   }
   100% {
-    transform: translateX(0);
+    transform: translateX(-100%);
   }
 }
 @keyframes game-name-reverse {
   0% {
-    transform: translateX(0);
+    transform: translateX(-100%);
   }
   100% {
-    transform: translateX(-100%);
+    transform: translateX(0);
   }
 }
 
@@ -145,35 +121,12 @@
 }
 
 .mirror-off {
-  animation: swap-off 3s step-end infinite;
+  animation: none;
+  opacity: 1;
 }
 
-.mirror-on {
-  animation: swap-on 3s step-end infinite;
-}
-
-.sign-off {
-  animation: swap-off 3.5s step-endn infinite;
-}
-
-.sign-on {
-  animation: swap-on 3.5s step-end infinite;
-}
-
-.sign-date {
-  animation: sign-date-angle 3.5s step-end infinite;
-}
-
-@keyframes sign-date-angle {
-  0% {
-    top: 69%;
-    transform: translate(-50%, -50%) rotate(0deg);
-  }
-  50%,
-  100% {
-    top: 69%;
-    transform: translate(-50%, -50%) rotate(-7deg);
-  }
+.mirror-word {
+  animation: swap-on 3s step-end 1s infinite;
 }
 
 @keyframes swap-off {
@@ -193,6 +146,20 @@
   50%,
   100% {
     opacity: 1;
+  }
+}
+
+.sign {
+  animation: sign-tilt 3.5s ease-in-out infinite;
+}
+
+@keyframes sign-tilt {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-7deg);
   }
 }
 

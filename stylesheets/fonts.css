@@ -3,3 +3,9 @@
   src: url("../fonts/Ireland.ttf") format("truetype");
   font-weight: 700;
 }
+
+@font-face {
+  font-family: "Arial";
+  src: url("../fonts/ofont.ru_Arial.ttf") format("truetype");
+  font-weight: 700;
+}
