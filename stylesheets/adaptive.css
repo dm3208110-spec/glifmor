@@ -1,3 +1,4 @@
+/* ИИ: ChatGPT написал как сделать адаптив, чтобы секции из 2 столбцов вставали в 1. Запись №7 в README */
 @media (max-width: 874px) {
   .world {
     grid-template-columns: 1fr;

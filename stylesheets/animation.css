@@ -1,3 +1,4 @@
+/* ИИ: ChatGPT написал как сделать анимацию для первого экрана. Запись №8 в README */
 .fone-before {
   opacity: 1;
   animation: none;
@@ -77,6 +78,8 @@
   animation: marquee 10s linear infinite;
 }
 
+/* ИИ: ChatGPT исправил и переписал код для анимации персонажа, перемещении по секции и смена кадров. Запись №9 в README */
+
 .girl {
   animation:
     walk-cycle 1s step-end infinite,
@@ -125,6 +128,8 @@
   opacity: 1;
 }
 
+/* ИИ: ChatGPT написал код для анимации текста в зеркале, и чтобы анимация срабатывала не в тоже время, что анимация часов. Запись №11 в README */
+
 .mirror-word {
   animation: swap-on 3s step-end 1s infinite;
 }
@@ -162,6 +167,8 @@
     transform: rotate(-7deg);
   }
 }
+
+/* ИИ: ChatGPT написал код для анимации элементов, изменяющихся при наведении курсора. Запись №10 в README */
 
 .candle:hover .candle-off {
   opacity: 0;

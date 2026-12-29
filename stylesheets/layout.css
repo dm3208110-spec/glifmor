@@ -155,6 +155,8 @@ body {
   background-repeat: no-repeat;
 }
 
+/* ИИ: ChatGPT написал соотношения, чтобы секции сохраняли размер при изменнении размера экрана. Запись №1 в README */
+
 .candels {
   aspect-ratio: 301 / 161;
   background-image: url(../images/candle-fone.jpg);
@@ -188,6 +190,8 @@ body {
   background-image: url(../images/sign-fone.jpg);
 }
 
+/* ИИ: ChatGPT написал код для элементов, которые меняюся при наведнии. Запись №2 в README */
+
 button.candle,
 button.grave {
   position: absolute;
@@ -196,17 +200,6 @@ button.grave {
   padding: 0;
   margin: 0;
   background: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-
-button:focus {
-  outline: none;
-}
-
-.button:focus-visible {
-  outline: 1px dashed #ded1e9;
-  outline-offset: 2px;
 }
 
 .candle {
@@ -232,7 +225,6 @@ button:focus {
   bottom: 0;
   left: 0;
   width: 100%;
-  object-fit: fill;
 }
 
 .candle-off {
@@ -255,7 +247,6 @@ button:focus {
   bottom: 0;
   left: 0;
   width: 100%;
-  object-fit: fill;
 }
 
 .grave-name {
@@ -300,6 +291,8 @@ button:focus {
   width: 100%;
 }
 
+/* ИИ: ChatGPT написал код для того, чтобы потом сделать анимацию идущего персонажа. Запись №3 в README */
+
 .girl {
   position: absolute;
   bottom: 7.84%;
@@ -318,13 +311,14 @@ button:focus {
   height: 47.95%;
 }
 
+/* ИИ: ChatGPT подсказал написать так, чтобы картинки при анимации накладывались друг на друга, сохраняя одинаковые размеры. Запись №4 в README */
+
 .clock img,
 .mirror img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: fill;
 }
 
 .clock-on,
@@ -354,20 +348,9 @@ button:focus {
   bottom: 0;
   width: 87.28%;
   height: 96.04%;
-  object-fit: fill;
 }
 
-.sign-on {
-  position: absolute;
-  inset: 0;
-  opacity: 0;
-}
-
-.sign-on img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-}
+/* ИИ: ChatGPT написал как поставить текст внутри двигающейся рамки. Запись №5 в README */
 
 .sign-date {
   position: absolute;
